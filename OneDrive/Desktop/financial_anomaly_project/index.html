@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gerçek Zamanlı Finansal Veri Analitiği</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+<body>
+
+<header>
+    <h1>📈 Gerçek Zamanlı Kripto Veri Analitiği</h1>
+    <p>WebSocket Tabanlı Stream Processing Pipeline</p>
+</header>
+
+<div class="container">
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>₿ Bitcoin</h3>
+            <p id="btcPrice">-</p>
+        </div>
+
+        <div class="card">
+            <h3>Ξ Ethereum</h3>
+            <p id="ethPrice">-</p>
+        </div>
+
+        <div class="card">
+            <h3>◎ Solana</h3>
+            <p id="solPrice">-</p>
+        </div>
+
+        <div class="card">
+            <h3>✕ XRP</h3>
+            <p id="xrpPrice">-</p>
+        </div>
+
+    </div>
+
+    <div class="panel">
+
+        <h2>📊 Canlı Grafik</h2>
+
+        <select id="coinSelector">
+            <option value="btcusdt">Bitcoin (BTC)</option>
+            <option value="ethusdt">Ethereum (ETH)</option>
+            <option value="solusdt">Solana (SOL)</option>
+            <option value="xrpusdt">Ripple (XRP)</option>
+        </select>
+
+        <canvas id="cryptoChart"></canvas>
+
+    </div>
+
+    <div class="panel">
+
+        <h2>📈 Analitik Bilgiler</h2>
+
+        <ul>
+            <li>Seçili Coin : <strong id="selectedCoin">BTC</strong></li>
+            <li>Maksimum Fiyat : <strong id="maxPrice">0</strong></li>
+            <li>Minimum Fiyat : <strong id="minPrice">0</strong></li>
+            <li>Anomali Sayısı : <strong id="anomalyCount">0</strong></li>
+            <li>Son Güncelleme : <strong id="lastUpdate">-</strong></li>
+        </ul>
+
+    </div>
+
+    <div class="panel">
+
+        <h2>🚨 Anomali Kayıtları</h2>
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Saat</th>
+                    <th>Coin</th>
+                    <th>Değişim</th>
+                </tr>
+            </thead>
+
+            <tbody id="anomalyTable"></tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
